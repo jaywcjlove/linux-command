@@ -409,7 +409,7 @@ git revert <commit-hash>
 git checkout --orphan gh-pages
 # 删除新建的gh-pages分支原本的内容，如果不删除，提交将作为当前分支的第一个commit
 git rm -rf .
-# 查看一下状态 有可能上面一条命令，没有删除还没有提交的的文件
+# 查看一下状态 有可能上面一条命令，没有删除还没有提交的文件
 git state 
 ```
 

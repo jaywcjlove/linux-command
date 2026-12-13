@@ -153,7 +153,7 @@ netstat -i
 
  **IP和TCP分析** 
 
-查看连接某服务端口最多的的IP地址：
+查看连接某服务端口最多的IP地址：
 
 ```shell
 netstat -ntu | grep :80 | awk '{print $5}' | cut -d: -f1 | awk '{++ip[$1]} END {for(i in ip) print ip[i],"\t",i}' | sort -nr
