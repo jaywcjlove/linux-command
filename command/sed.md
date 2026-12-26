@@ -110,6 +110,8 @@ sed -n 's/test/TEST/p' file
 sed -i 's/book/books/g' file
 ```
 
+macOS 自带的 `sed` 需要显式传入空后缀才能原地替换且不留备份，例如 `sed -i '' 's/book/books/g' file`。GNU sed 和 macOS 自带的 `sed` 都支持 `sed -i.bak 's/book/books/g' file`，原文件内容会保存在 `file.bak`。
+
 ###  全面替换标记g 
 
 使用后缀 /g 标记会替换每一行中的所有匹配：
